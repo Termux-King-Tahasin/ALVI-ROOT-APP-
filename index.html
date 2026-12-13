@@ -264,4 +264,105 @@
     
     .empty-orders { text-align: center; color: var(--text-dark); font-size: 14px; padding: 32px 0; }
     .clear-btn { width: 100%; padding: 12px; background: rgba(127, 29, 29, 0.5); color: #fca5a5; border: 1px solid #991b1b; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 12px; font-family: inherit; }
+    .cart-total-row { display: flex; justify-content: space-between; border-top: 1px dashed var(--tergent-box input { width: auto; accent-color: #ef4444; transform: scale(1.3); }
+    .urgent-text { font-size: 14px; font-weight: 600; color: #fca5a5; }
+
+    .coupon-box { margin: 10px 0 16px 0; padding: 12px; background: var(--input-bg); border: 1px dashed #fbbf24; border-radius: 12px; }
+    .coupon-box label { color: #fbbf24; font-weight: 700; margin-bottom: 8px; display: block; }
+    .coupon-row { display: flex; gap: 8px; }
+    .coupon-row input { flex: 1; text-transform: uppercase; }
+    .coupon-apply { padding: 0 16px; border: none; border-radius: 12px; background: #f59e0b; color: #0b1120; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+    .coupon-msg { margin-top: 8px; font-size: 13px; font-weight: 600; min-height: 18px; color: #4ade80; }
+    .coupon-msg.error { color: #f87171; }
+    
+    .action-btns { display: flex; gap: 10px; }
+    .order-btn { flex: 1; padding: 14px; border: none; border-radius: 14px; background: #16a34a; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; transition: 0.2s; }
+    .cart-add-btn { flex: 1; padding: 14px; border: none; border-radius: 14px; background: #ea580c; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; transition: 0.2s; }
+    .order-btn:active, .cart-add-btn:active { transform: scale(0.98); }
+
+    .payment-box { display: none; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-color); }
+    .pay-methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .pay-btn { padding: 10px 6px; border-radius: 10px; border: 1px solid var(--border-color); background: var(--input-bg); color: var(--text-main); font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; transition: 0.2s; }
+    .pay-btn.active { border-color: #4ade80; background: #14532d; color: #fff; }
+    
+    .pay-info { background: var(--input-bg); border: 1px dashed #38bdf8; border-radius: 12px; padding: 14px; font-size: 14px; margin-bottom: 14px; color: #bae6fd; line-height: 1.6; text-align: center; position: relative; }
+    body.light-theme .pay-info { color: #0284c7; }
+    .pay-info .qr-img { display: block; margin: 12px auto; border-radius: 12px; width: 150px; height: 150px; border: 3px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    .pay-guide-link { display: block; margin-top: 8px; font-size: 12px; color: #fbbf24; text-decoration: underline; cursor: pointer; }
+    
+    .copy-btn { padding: 8px 12px; background: #1e40af; color: #fff; border: 1px solid #3b82f6; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; font-family: inherit; }
+    .copy-btn.copied { background: #16a34a; border-color: #22c55e; }
+    .submit-pay-btn { width: 100%; padding: 14px; border: none; border-radius: 14px; background: #0284c7; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .msg { margin-top: 12px; font-size: 14px; font-weight: 600; text-align: center; min-height: 20px; color: #4ade80; }
+    .msg.error { color: #f87171; }
+    .receipt { margin-top: 14px; background: var(--input-bg); border: 1px solid #22c55e; border-radius: 12px; padding: 14px; font-size: 14px; line-height: 1.8; display: none; }
+
+    /* Receipt Action Buttons */
+    .receipt-actions { display: flex; gap: 8px; margin-top: 12px; border-top: 1px dashed var(--border-color); padding-top: 12px; }
+    .rcp-btn { flex: 1; padding: 8px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 13px; display: flex; justify-content: center; align-items: center; gap: 6px; font-family: inherit; transition: 0.2s; }
+    .rcp-copy { background: #334155; color: #f8fafc; }
+    .rcp-copy:hover { background: #475569; }
+    .rcp-share { background: #2563eb; color: #fff; }
+    .rcp-share:hover { background: #1d4ed8; }
+
+    /* Leaderboard & FAQ */
+    .leaderboard, .faq-section { margin: 0 16px 20px 16px; background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 16px; }
+    .leaderboard h3, .faq-section h3 { margin: 0 0 12px 0; font-size: 16px; text-align: center; color: var(--text-main); font-weight: 700; }
+    .lb-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed var(--border-color); font-size: 14px; }
+    .lb-row:last-child { border-bottom: none; }
+    .lb-name { font-weight: 600; }
+    .lb-orders { color: #fbbf24; font-weight: 700; }
+
+    /* FAQ Specific */
+    .faq-item { border-bottom: 1px solid var(--border-color); margin-bottom: 8px; padding-bottom: 8px; }
+    .faq-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .faq-q { font-size: 14px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 8px 0; }
+    .faq-q span { font-size: 20px; color: #38bdf8; transition: 0.3s; }
+    .faq-a { font-size: 13px; color: var(--text-muted); display: none; padding-bottom: 8px; line-height: 1.5; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-q span { transform: rotate(45deg); }
+
+    /* Bottom Navigation */
+    .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; height: 65px; background: var(--panel-bg); border-top: 1px solid var(--border-color); display: flex; justify-content: space-around; align-items: center; z-index: 100; max-width: 480px; margin: auto; box-shadow: 0 -4px 15px rgba(0,0,0,0.1); padding-bottom: env(safe-area-inset-bottom); }
+    .nav-item { display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-dark); font-size: 11px; font-weight: 600; text-decoration: none; flex: 1; height: 100%; position: relative; cursor: pointer; transition: 0.2s; font-family: inherit; background: transparent; border: none; }
+    .nav-item.active { color: #38bdf8; }
+    .nav-item .nav-icon { font-size: 22px; margin-bottom: 2px; transition: 0.2s; }
+    .nav-item.active .nav-icon { transform: translateY(-2px); }
+    .nav-item .badge-count { position: absolute; top: 8px; right: calc(50% - 16px); background: #ef4444; color: #fff; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 999px; min-width: 18px; text-align: center; display: none; border: 2px solid var(--panel-bg); }
+    .status-dot { position: absolute; top: 6px; right: calc(50% - 14px); width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--panel-bg); }
+    .status-online { background: #22c55e; }
+
+    /* 🌟 Floating Actions (WhatsApp, Call, Back to Top) */
+    .floating-actions {
+      position: fixed; right: 16px; bottom: 80px; display: flex; flex-direction: column; gap: 10px; z-index: 90;
+    }
+    .float-btn {
+      width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 24px; color: white; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.3); border: none; cursor: pointer;
+      transition: 0.3s;
+    }
+    .float-btn:hover { transform: scale(1.1); }
+    .btn-wa-float { background: #25D366; }
+    .btn-call-float { background: #3b82f6; }
+    .btn-top { background: #475569; display: none; font-size: 20px; }
+
+    /* Live Notification Toast */
+    .live-toast { position: fixed; top: -100px; left: 50%; transform: translateX(-50%); background: var(--panel-bg); border: 1px solid #4ade80; padding: 12px 20px; border-radius: 30px; font-size: 14px; font-weight: 500; box-shadow: 0 10px 30px rgba(0,0,0,0.5); z-index: 999; transition: top 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); display: flex; align-items: center; gap: 10px; color: var(--text-main); width: max-content; max-width: 90%; }
+    .live-toast.show { top: 20px; }
+
+    /* Modals */
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 200; padding: 16px; overflow-y: auto; backdrop-filter: blur(4px); }
+    .modal.show { display: block; }
+    .modal-content { max-width: 480px; margin: 30px auto; background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 20px; padding: 20px; color: var(--text-main); box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    .modal-header h3 { margin: 0; font-size: 18px; font-weight: 700; }
+    .modal-header button { background: var(--input-bg); border: 1px solid var(--border-color); color: var(--text-main); width: 32px; height: 32px; border-radius: 50%; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    
+    .order-item { background: var(--input-bg); border: 1px solid var(--border-color); border-radius: 14px; padding: 14px; margin-bottom: 12px; font-size: 14px; line-height: 1.6; position: relative; color: var(--text-main); }
+    .order-item .order-tag { display: inline-block; background: #4ade80; color: #0b1120; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; margin-bottom: 8px; }
+    .reorder-btn { margin-top: 10px; padding: 8px 16px; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
+    .cart-remove-btn { position: absolute; right: 12px; top: 12px; background: rgba(127, 29, 29, 0.8); color: #fecaca; border: none; border-radius: 8px; padding: 4px 10px; font-size: 12px; cursor: pointer; font-weight: 600; font-family: inherit; }
+    
+    .empty-orders { text-align: center; color: var(--text-dark); font-size: 14px; padding: 32px 0; }
+    .clear-btn { width: 100%; padding: 12px; background: rgba(127, 29, 29, 0.5); color: #fca5a5; border: 1px solid #991b1b; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 12px; font-family: inherit; }
     .cart-total-row { display: flex; justify-content: space-between; border-top: 1px dashed var(--te
