@@ -45,10 +45,8 @@
     
     .app { max-width: 480px; margin: auto; }
 
-    /* Top Area */
     .header-top { padding: 16px 16px 0 16px; }
     
-    /* 🌟 নতুন নিয়ন ব্যানার */
     .banner { 
       background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); 
       border: 1px solid #6366f1;
@@ -87,7 +85,6 @@
     .icon-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 16px; transition: 0.2s; }
     .icon-btn:hover { background: rgba(255,255,255,0.2); }
 
-    /* Sticky Filters */
     .sticky-filters { position: sticky; top: 0; z-index: 50; background: var(--bg-color); padding: 10px 16px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); backdrop-filter: blur(10px); transition: background 0.3s; }
     .search-wrap { position: relative; margin-bottom: 10px; }
     .search-input { width: 100%; padding: 10px 40px 10px 16px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--panel-bg); color: var(--text-main); font-size: 14px; font-family: inherit; transition: 0.3s; }
@@ -96,7 +93,6 @@
     .search-clear { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: transparent; border: none; color: var(--text-dark); font-size: 18px; cursor: pointer; padding: 4px 8px; display: none; }
     .search-clear.show { display: block; }
 
-    /* Tabs */
     .tabs { display: flex; gap: 6px; margin-bottom: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; flex-wrap: nowrap; }
     .tabs::-webkit-scrollbar { display: none; }
     .tab-btn { flex: 0 0 auto; padding: 8px 16px; border: 1px solid var(--border-color); background: var(--panel-bg); color: var(--text-muted); border-radius: 10px; font-weight: 600; font-size: 13px; cursor: pointer; white-space: nowrap; transition: 0.3s; font-family: inherit; }
@@ -108,7 +104,6 @@
     .sub-tab-btn { flex: 0 0 auto; padding: 6px 12px; border: 1px solid var(--border-color); background: var(--input-bg); color: var(--text-muted); border-radius: 10px; font-weight: 600; font-size: 12px; cursor: pointer; font-family: inherit; transition: 0.3s; white-space: nowrap; }
     .sub-tab-btn.active { background: #0ea5e9; color: #0b1120; border-color: #38bdf8; }
 
-    /* Cards */
     .cards { padding: 10px 16px 20px 16px; display: grid; grid-template-columns: 1fr; gap: 12px; scroll-margin-top: 140px; }
     .back-btn { grid-column: 1 / -1; padding: 12px; border: 1px solid var(--border-color); background: var(--input-bg); color: var(--text-muted); border-radius: 12px; font-weight: 600; font-size: 14px; cursor: pointer; font-family: inherit; transition: 0.2s; }
     .back-btn:hover { background: var(--panel-bg); }
@@ -132,11 +127,9 @@
     .badge-low-stock { background: rgba(220, 38, 38, 0.9); color: #fff; animation: pulse 2s infinite; }
     .empty-result { text-align: center; color: var(--text-dark); font-size: 14px; padding: 32px 16px; grid-column: 1 / -1; }
 
-    /* Custom Order Button */
     .custom-order-btn { margin: 0 16px 20px 16px; padding: 14px; background: var(--input-bg); border: 1px dashed #38bdf8; color: #38bdf8; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; text-align: center; font-family: inherit; display: flex; align-items: center; justify-content: center; gap: 8px; transition: 0.2s; }
     .custom-order-btn:hover { background: rgba(56, 189, 248, 0.1); }
 
-    /* Form Panel */
     .panel { margin: 0 16px 20px 16px; background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 20px; padding: 20px; color: var(--text-main); scroll-margin-top: 140px; }
     .summary-row { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 15px; align-items: center; }
     .summary-row.discount { color: #4ade80; font-weight: 600; }
@@ -151,7 +144,6 @@
     .quick-note-btn { background: var(--border-color); border: none; color: var(--text-main); padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; transition: 0.2s; }
     .quick-note-btn:hover { background: #475569; }
 
-    /* Urgent Checkbox */
     .urgent-box { display: flex; align-items: center; gap: 10px; background: rgba(220, 38, 38, 0.1); border: 1px dashed #ef4444; padding: 12px; border-radius: 12px; margin-bottom: 14px; cursor: pointer; transition: 0.2s; }
     .urgent-box.active { background: rgba(220, 38, 38, 0.2); border-style: solid; }
     .urgent-box input { width: auto; accent-color: #ef4444; transform: scale(1.3); }
@@ -187,7 +179,6 @@
     .msg.error { color: #f87171; }
     .receipt { margin-top: 14px; background: var(--input-bg); border: 1px solid #22c55e; border-radius: 12px; padding: 14px; font-size: 14px; line-height: 1.8; display: none; }
 
-    /* Receipt Action Buttons */
     .receipt-actions { display: flex; gap: 8px; margin-top: 12px; border-top: 1px dashed var(--border-color); padding-top: 12px; }
     .rcp-btn { flex: 1; padding: 8px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 13px; display: flex; justify-content: center; align-items: center; gap: 6px; font-family: inherit; transition: 0.2s; }
     .rcp-copy { background: #334155; color: #f8fafc; }
@@ -195,7 +186,6 @@
     .rcp-share { background: #2563eb; color: #fff; }
     .rcp-share:hover { background: #1d4ed8; }
 
-    /* Leaderboard & FAQ */
     .leaderboard, .faq-section { margin: 0 16px 20px 16px; background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 16px; }
     .leaderboard h3, .faq-section h3 { margin: 0 0 12px 0; font-size: 16px; text-align: center; color: var(--text-main); font-weight: 700; }
     .lb-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed var(--border-color); font-size: 14px; }
@@ -203,7 +193,6 @@
     .lb-name { font-weight: 600; }
     .lb-orders { color: #fbbf24; font-weight: 700; }
 
-    /* FAQ Specific */
     .faq-item { border-bottom: 1px solid var(--border-color); margin-bottom: 8px; padding-bottom: 8px; }
     .faq-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
     .faq-q { font-size: 14px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 8px 0; }
@@ -212,7 +201,6 @@
     .faq-item.open .faq-a { display: block; }
     .faq-item.open .faq-q span { transform: rotate(45deg); }
 
-    /* Bottom Navigation */
     .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; height: 65px; background: var(--panel-bg); border-top: 1px solid var(--border-color); display: flex; justify-content: space-around; align-items: center; z-index: 100; max-width: 480px; margin: auto; box-shadow: 0 -4px 15px rgba(0,0,0,0.1); padding-bottom: env(safe-area-inset-bottom); }
     .nav-item { display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-dark); font-size: 11px; font-weight: 600; text-decoration: none; flex: 1; height: 100%; position: relative; cursor: pointer; transition: 0.2s; font-family: inherit; background: transparent; border: none; }
     .nav-item.active { color: #38bdf8; }
@@ -222,7 +210,6 @@
     .status-dot { position: absolute; top: 6px; right: calc(50% - 14px); width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--panel-bg); }
     .status-online { background: #22c55e; }
 
-    /* 🌟 Floating Actions (WhatsApp, Call, Back to Top) */
     .floating-actions {
       position: fixed; right: 16px; bottom: 80px; display: flex; flex-direction: column; gap: 10px; z-index: 90;
     }
@@ -236,11 +223,9 @@
     .btn-call-float { background: #3b82f6; }
     .btn-top { background: #475569; display: none; font-size: 20px; }
 
-    /* Live Notification Toast */
     .live-toast { position: fixed; top: -100px; left: 50%; transform: translateX(-50%); background: var(--panel-bg); border: 1px solid #4ade80; padding: 12px 20px; border-radius: 30px; font-size: 14px; font-weight: 500; box-shadow: 0 10px 30px rgba(0,0,0,0.5); z-index: 999; transition: top 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); display: flex; align-items: center; gap: 10px; color: var(--text-main); width: max-content; max-width: 90%; }
     .live-toast.show { top: 20px; }
 
-    /* Modals */
     .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 200; padding: 16px; overflow-y: auto; backdrop-filter: blur(4px); }
     .modal.show { display: block; }
     .modal-content { max-width: 480px; margin: 30px auto; background: var(--panel-bg); border: 1px solid var(--border-color); border-radius: 20px; padding: 20px; color: var(--text-main); box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
@@ -257,7 +242,6 @@
     .clear-btn { width: 100%; padding: 12px; background: rgba(127, 29, 29, 0.5); color: #fca5a5; border: 1px solid #991b1b; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 12px; font-family: inherit; }
     .cart-total-row { display: flex; justify-content: space-between; border-top: 1px dashed var(--text-dark); padding-top: 14px; margin: 14px 0; font-size: 18px; font-weight: 700; color: #4ade80; }
 
-    /* Support Buttons */
     .support-btn-group { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
     .sup-btn { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 14px; border-radius: 12px; text-decoration: none; font-size: 16px; font-weight: 600; color: #fff; transition: 0.2s; }
     .sup-btn:hover { transform: scale(1.02); }
@@ -265,7 +249,6 @@
     .btn-wa { background: #25D366; color: #fff; }
     .btn-call { background: #10b981; color: #fff; }
 
-    /* Order Tracker */
     .status-stepper { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; margin-bottom: 4px; position: relative; }
     .status-stepper::before { content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 2px; background: var(--border-color); z-index: 1; transform: translateY(-50%); }
     .step { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; background: var(--input-bg); padding: 0 4px; }
@@ -275,13 +258,11 @@
     .step.active .step-label { color: #38bdf8; }
     .urgent-tag { color: #ef4444; font-weight: bold; font-size: 12px; margin-left: 6px; }
 
-    /* Welcome Modal */
     .welcome-img { text-align: center; font-size: 50px; margin-bottom: 10px; }
     .welcome-title { text-align: center; font-size: 20px; font-weight: 700; margin-bottom: 10px; color: #38bdf8; }
     .welcome-text { text-align: center; font-size: 14px; margin-bottom: 20px; line-height: 1.6; }
     .welcome-code { background: var(--input-bg); border: 1px dashed #38bdf8; padding: 10px; border-radius: 8px; text-align: center; font-size: 18px; font-weight: 700; color: #38bdf8; letter-spacing: 2px; margin-bottom: 20px; }
 
-    /* Guide Steps */
     .guide-step { display: flex; gap: 12px; margin-bottom: 16px; }
     .guide-num { background: #38bdf8; color: #0b1120; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; }
     .guide-text { font-size: 14px; line-height: 1.5; color: var(--text-main); }
@@ -290,7 +271,6 @@
 <body>
   <div class="app">
     
-    <!-- Top Scrollable Header -->
     <div class="header-top">
       <div class="banner">
         <div class="badge">⚡ INSTANT ORDER</div>
@@ -303,7 +283,6 @@
       </div>
     </div>
 
-    <!-- Sticky Filters -->
     <div class="sticky-filters">
       <div class="search-wrap">
         <input class="search-input" id="searchInput" type="text" placeholder="🔍 প্যানেল বা সার্ভিস খুঁজুন..." oninput="handleSearch(this.value)" />
@@ -325,15 +304,12 @@
       </div>
     </div>
 
-    <!-- Main Cards List -->
     <div class="cards" id="cardList"></div>
 
-    <!-- 📝 Custom Order Button -->
     <button type="button" class="custom-order-btn" onclick="openCustomOrder()">
       <span>🛠️ আপনার প্রয়োজনীয় সার্ভিস খুঁজে পাননি? এখানে রিকোয়েস্ট করুন</span>
     </button>
 
-    <!-- Order Form -->
     <div class="panel" id="orderFormPanel">
       <div class="summary-row">
         <span>প্যাকেজ:</span>
@@ -341,7 +317,6 @@
       </div>
       <div class="summary-row"><span>ক্যাটাগরি:</span><span id="sCat">-</span></div>
       
-      <!-- ⚡ Urgent Delivery Option -->
       <div class="urgent-box" id="urgentBox" onclick="toggleUrgent()">
         <input type="checkbox" id="urgentCheck" onclick="event.stopPropagation(); toggleUrgent()">
         <div class="urgent-text">⚡ Urgent Delivery (১০ মিনিটে ডেলিভারি) - +৫০ TK</div>
@@ -389,7 +364,6 @@
         </div>
         <div class="pay-info" id="payInfoBox"></div>
         
-        <!-- 📖 Payment Guide Link -->
         <div style="text-align: center; margin-bottom: 14px;">
           <span class="pay-guide-link" onclick="openPaymentGuide()">❓ কীভাবে পেমেন্ট করবেন? (গাইড দেখুন)</span>
         </div>
@@ -405,7 +379,6 @@
       <div class="receipt" id="receiptBox"></div>
     </div>
 
-    <!-- FAQ Section -->
     <div class="faq-section">
       <h3>❓ সাধারণ জিজ্ঞাসা (FAQ)</h3>
       <div class="faq-item" onclick="toggleFaq(this)">
@@ -418,7 +391,6 @@
       </div>
     </div>
 
-    <!-- Leaderboard -->
     <div class="leaderboard">
       <h3>🏆 এই মাসের টপ কাস্টমার</h3>
       <div class="lb-row"><span class="lb-name">🥇 Tanvir Ahmed</span><span class="lb-orders">25 Orders</span></div>
@@ -427,14 +399,12 @@
     </div>
   </div>
 
-  <!-- 🌟 Floating Actions (WhatsApp, Call, Back to Top) -->
   <div class="floating-actions">
     <button class="float-btn btn-top" id="backToTop" onclick="scrollToTop()" title="Back to Top">⬆️</button>
     <a href="https://wa.me/8801950173170" target="_blank" class="float-btn btn-wa-float" title="WhatsApp">💬</a>
     <a href="tel:01950173170" class="float-btn btn-call-float" title="Direct Call">📞</a>
   </div>
 
-  <!-- Bottom Navigation Bar -->
   <div class="bottom-nav">
     <button class="nav-item active" onclick="scrollToTop(); setFilter('root', document.querySelector('.tab-btn'))">
       <div class="nav-icon">🏠</div>Home
@@ -453,10 +423,8 @@
     </a>
   </div>
 
-  <!-- Live Notification Toast -->
   <div id="liveToast" class="live-toast"></div>
 
-  <!-- Orders Modal -->
   <div class="modal" id="ordersModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -467,7 +435,6 @@
     </div>
   </div>
 
-  <!-- Cart Modal -->
   <div class="modal" id="cartModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -481,7 +448,6 @@
     </div>
   </div>
 
-  <!-- Support Modal -->
   <div class="modal" id="supportModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -497,7 +463,6 @@
     </div>
   </div>
 
-  <!-- Welcome Offer Modal -->
   <div class="modal" id="welcomeModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -512,7 +477,6 @@
     </div>
   </div>
 
-  <!-- Custom Order Modal -->
   <div class="modal" id="customOrderModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -532,7 +496,6 @@
     </div>
   </div>
 
-  <!-- Payment Guide Modal -->
   <div class="modal" id="payGuideModal">
     <div class="modal-content">
       <div class="modal-header">
@@ -586,12 +549,73 @@
     const DEFAULT_DELIVERY = "5-10 min";
     const URGENT_FEE = 50;
 
+    // 🌟 নতুন আপডেট: Infinix (MediaTek/Unisoc), Tecno (MediaTek/Unisoc), Motorola (Country Lock 1500 / No Lock 1000), Xiaomi (Global/Chinese/MIUI)
     const rootBrands = [
-      { id: "xiaomi", name: "Xiaomi", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 500, noPcPrice: 700 }, { id: "mediatek", name: "MediaTek", pcPrice: 400, noPcPrice: 600 } ] },
-      { id: "motorola", name: "Motorola", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 600, noPcPrice: 800 }, { id: "mediatek", name: "MediaTek", pcPrice: 500, noPcPrice: 700 } ] },
-      { id: "infinix", name: "Infinix", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 400, noPcPrice: 600 }, { id: "mediatek", name: "MediaTek", pcPrice: 350, noPcPrice: 550 } ] },
+      {
+        id: "xiaomi", name: "Xiaomi",
+        regions: [
+          {
+            id: "global", name: "Global",
+            models: [
+              { id: "xiaomi_13", name: "Xiaomi 13", snapPrice: 500, mtkPrice: 400 },
+              { id: "xiaomi_14", name: "Xiaomi 14", snapPrice: 600, mtkPrice: 500 },
+              { id: "xiaomi_15", name: "Xiaomi 15", snapPrice: 700, mtkPrice: 600 },
+              { id: "xiaomi_17", name: "Xiaomi 17", snapPrice: 800, mtkPrice: 700 },
+              { id: "redmi_note_12", name: "Redmi Note 12", snapPrice: 400, mtkPrice: 350 },
+              { id: "redmi_note_13", name: "Redmi Note 13", snapPrice: 450, mtkPrice: 400 },
+              { id: "redmi_note_14", name: "Redmi Note 14", snapPrice: 500, mtkPrice: 450 },
+              { id: "redmi_12", name: "Redmi 12", snapPrice: 350, mtkPrice: 300 },
+              { id: "redmi_13", name: "Redmi 13", snapPrice: 400, mtkPrice: 350 },
+              { id: "poco_f5", name: "POCO F5", snapPrice: 550, mtkPrice: 450 },
+              { id: "poco_f6", name: "POCO F6", snapPrice: 600, mtkPrice: 500 },
+              { id: "poco_x6_pro", name: "POCO X6 Pro", snapPrice: 550, mtkPrice: 450 },
+              { id: "poco_x7", name: "POCO X7", snapPrice: 650, mtkPrice: 550 }
+            ]
+          },
+          {
+            id: "chinese", name: "Chinese",
+            models: [
+              { id: "xiaomi_13_cn", name: "Xiaomi 13", snapPrice: 500, mtkPrice: 400 },
+              { id: "xiaomi_14_cn", name: "Xiaomi 14", snapPrice: 600, mtkPrice: 500 },
+              { id: "xiaomi_15_cn", name: "Xiaomi 15", snapPrice: 700, mtkPrice: 600 },
+              { id: "redmi_note_12_cn", name: "Redmi Note 12", snapPrice: 400, mtkPrice: 350 },
+              { id: "redmi_note_13_cn", name: "Redmi Note 13", snapPrice: 450, mtkPrice: 400 },
+              { id: "poco_f5_cn", name: "POCO F5", snapPrice: 550, mtkPrice: 450 }
+            ]
+          },
+          {
+            id: "miui", name: "MIUI",
+            models: [
+              { id: "redmi_note_11", name: "Redmi Note 11", snapPrice: 400, mtkPrice: 350 },
+              { id: "redmi_note_10", name: "Redmi Note 10", snapPrice: 350, mtkPrice: 300 },
+              { id: "redmi_10c", name: "Redmi 10C", snapPrice: 300, mtkPrice: 250 },
+              { id: "redmi_9a", name: "Redmi 9A", snapPrice: 250, mtkPrice: 200 }
+            ]
+          }
+        ]
+      },
+      { 
+        id: "infinix", name: "Infinix", 
+        processors: [
+          { id: "mediatek", name: "MediaTek", pcPrice: 350, noPcPrice: 550 },
+          { id: "unisoc",   name: "Unisoc",   pcPrice: 300, noPcPrice: 500 }
+        ] 
+      },
+      { 
+        id: "tecno", name: "Tecno", 
+        processors: [
+          { id: "mediatek", name: "MediaTek", pcPrice: 350, noPcPrice: 550 },
+          { id: "unisoc",   name: "Unisoc",   pcPrice: 300, noPcPrice: 500 }
+        ] 
+      },
+      { 
+        id: "motorola", name: "Motorola", 
+        processors: [
+          { id: "country_lock", name: "Country Lock", pcPrice: 1500, noPcPrice: 1500 },
+          { id: "no_lock",      name: "No Lock",      pcPrice: 1000, noPcPrice: 1000 }
+        ] 
+      },
       { id: "samsung", name: "Samsung", processors: [ { id: "exynos", name: "Exynos", pcPrice: 500, noPcPrice: 700 }, { id: "snapdragon", name: "Snapdragon", pcPrice: 550, noPcPrice: 750 } ] },
-      { id: "tecno", name: "Tecno", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 400, noPcPrice: 600 }, { id: "mediatek", name: "MediaTek", pcPrice: 350, noPcPrice: 550 } ] },
       { id: "realme", name: "Realme", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 500, noPcPrice: 700 }, { id: "mediatek", name: "MediaTek", pcPrice: 450, noPcPrice: 650 } ] },
       { id: "oppo", name: "Oppo", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 500, noPcPrice: 700 }, { id: "mediatek", name: "MediaTek", pcPrice: 450, noPcPrice: 650 } ] },
       { id: "vivo", name: "Vivo", processors: [ { id: "snapdragon", name: "Snapdragon", pcPrice: 500, noPcPrice: 700 }, { id: "mediatek", name: "MediaTek", pcPrice: 450, noPcPrice: 650 } ] },
@@ -647,6 +671,8 @@
     let selectedItem = null;
     let selectedPayMethod = "bKash";
     let selectedRootBrand = null;
+    let selectedRootRegion = null;
+    let selectedRootModel = null;
     let selectedRootProcessor = null;
     let selectedPanelId = null;
     let selectedAccountId = null;
@@ -826,7 +852,7 @@
       const c = document.getElementById("searchClear");
       if (searchQuery) c.classList.add("show"); else c.classList.remove("show");
       if (searchQuery && (selectedPanelId || selectedRootBrand || selectedAccountId || selectedFileId)) {
-        selectedPanelId = null; selectedRootBrand = null; selectedRootProcessor = null; selectedAccountId = null; selectedFileId = null; selectedItem = null;
+        selectedPanelId = null; selectedRootBrand = null; selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedAccountId = null; selectedFileId = null; selectedItem = null;
         resetCoupon(); renderSummary();
       }
       renderCards();
@@ -982,7 +1008,7 @@
       currentFilter = filter;
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       btnEl.classList.add("active");
-      selectedRootBrand = null; selectedRootProcessor = null; selectedPanelId = null; selectedAccountId = null; selectedFileId = null; selectedItem = null;
+      selectedRootBrand = null; selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedPanelId = null; selectedAccountId = null; selectedFileId = null; selectedItem = null;
       window.checkoutBundle = null;
       resetCoupon();
       const sub = document.getElementById("panelSubTabs");
@@ -1008,51 +1034,119 @@
       renderPanelCards(c);
     }
 
-    // 🌟 3-LEVEL ROOT
+    // 🌟 ROOT FLOW: Brand → (Xiaomi: Region → Model) → Processor/Option → With PC/Without PC
     function renderRootCards(container) {
+      // LEVEL 1: Brand list
       if (!selectedRootBrand) {
         let filtered = rootBrands.filter(b => !searchQuery || b.name.toLowerCase().includes(searchQuery));
         if (!filtered.length) { container.innerHTML = '<div class="empty-result">কোনো ফলাফল পাওয়া যায়নি।</div>'; return; }
         
         container.innerHTML = filtered.map(b =>
-          '<div class="pkg-card" onclick="selectRootBrand(\'' + b.id + '\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ROOT SERVICE</div></div><div class="pkg-title">' + b.name + '</div><div class="pkg-sub">Tap to select Processor</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+          '<div class="pkg-card" onclick="selectRootBrand(\'' + b.id + '\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ROOT SERVICE</div></div><div class="pkg-title">' + b.name + '</div><div class="pkg-sub">Tap to select options</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
         ).join("");
         return;
       }
       
       const brand = rootBrands.find(b => b.id === selectedRootBrand);
       
-      if (!selectedRootProcessor) {
+      // Xiaomi: Region selection
+      if (brand.regions && !selectedRootRegion) {
         let html = '<button type="button" class="back-btn" onclick="backToBrands()">← Back</button>';
-        html += brand.processors.map(proc => 
-          '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'' + proc.id + '\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ' + brand.name + ' • PROCESSOR</div></div><div class="pkg-title">' + proc.name + '</div><div class="pkg-sub">Tap to see With PC / Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+        html += brand.regions.map(reg => 
+          '<div class="pkg-card" onclick="selectRootRegion(\'' + brand.id + '\', \'' + reg.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • REGION</div></div><div class="pkg-title">' + reg.name + '</div><div class="pkg-sub">Tap to select Model</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div></div>'
         ).join("");
         container.innerHTML = html;
         return;
       }
-      
-      const proc = brand.processors.find(p => p.id === selectedRootProcessor);
-      const pcs = selectedItem && selectedItem.id === "root_" + brand.id + "_" + proc.id + "_pc";
-      const nps = selectedItem && selectedItem.id === "root_" + brand.id + "_" + proc.id + "_no_pc";
+
+      // Xiaomi: Model selection
+      if (brand.regions && selectedRootRegion && !selectedRootModel) {
+        const region = brand.regions.find(r => r.id === selectedRootRegion);
+        let html = '<button type="button" class="back-btn" onclick="backToRegions()">← Back to Regions</button>';
+        html += region.models.map(mod => 
+          '<div class="pkg-card" onclick="selectRootModel(\'' + brand.id + '\', \'' + region.id + '\', \'' + mod.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + region.name + '</div></div><div class="pkg-title">' + mod.name + '</div><div class="pkg-sub">Tap to see Processor options</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+        ).join("");
+        container.innerHTML = html;
+        return;
+      }
+
+      // Non-Xiaomi: Processor/Option selection
+      if (!brand.regions && !selectedRootProcessor) {
+        let html = '<button type="button" class="back-btn" onclick="backToBrands()">← Back</button>';
+        html += brand.processors.map(proc => 
+          '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'' + proc.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • OPTION</div></div><div class="pkg-title">' + proc.name + '</div><div class="pkg-sub">Tap to continue</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+        ).join("");
+        container.innerHTML = html;
+        return;
+      }
+
+      // Xiaomi: Processor selection after model
+      if (brand.regions && selectedRootModel && !selectedRootProcessor) {
+        const region = brand.regions.find(r => r.id === selectedRootRegion);
+        const model = region.models.find(m => m.id === selectedRootModel);
+        let html = '<button type="button" class="back-btn" onclick="backToModels()">← Back to Models</button>';
+        html += '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'snapdragon\')"><div class="pkg-header"><div class="pkg-cat">' + model.name + ' • PROCESSOR</div></div><div class="pkg-title">Snapdragon</div><div class="pkg-sub">Tap to see With PC / Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        html += '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'mediatek\')"><div class="pkg-header"><div class="pkg-cat">' + model.name + ' • PROCESSOR</div></div><div class="pkg-title">MediaTek</div><div class="pkg-sub">Tap to see With PC / Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        container.innerHTML = html;
+        return;
+      }
+
+      // LEVEL 3: With PC / Without PC (for Xiaomi & other brands)
+      let procName, pcPrice, noPcPrice, modelName = "";
+      if (brand.regions) {
+        const region = brand.regions.find(r => r.id === selectedRootRegion);
+        const model = region.models.find(m => m.id === selectedRootModel);
+        modelName = model.name;
+        if (selectedRootProcessor === "snapdragon") { procName = "Snapdragon"; pcPrice = model.snapPrice; noPcPrice = model.snapPrice + 200; }
+        else { procName = "MediaTek"; pcPrice = model.mtkPrice; noPcPrice = model.mtkPrice + 200; }
+      } else {
+        const proc = brand.processors.find(p => p.id === selectedRootProcessor);
+        procName = proc.name; pcPrice = proc.pcPrice; noPcPrice = proc.noPcPrice;
+      }
+
+      const pcs = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_pc");
+      const nps = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_no_pc");
       let html = '<button type="button" class="back-btn" onclick="backToProcessors()">← Back</button>';
-      html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + proc.id + '\', \'pc\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ' + brand.name + ' • ' + proc.name + '</div><div class="pkg-price">' + proc.pcPrice + ' TK</div></div><div class="pkg-title">With PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
-      html += '<div class="pkg-card ' + (nps ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + proc.id + '\', \'no_pc\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ' + brand.name + ' • ' + proc.name + '</div><div class="pkg-price">' + proc.noPcPrice + ' TK</div></div><div class="pkg-title">Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+      
+      // If Motorola or has special options, directly show options
+      if (brand.id === "motorola") {
+        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + pcPrice + ' TK</div></div><div class="pkg-title">' + procName + '</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div></div>';
+      } else {
+        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + pcPrice + ' TK</div></div><div class="pkg-title">With PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        html += '<div class="pkg-card ' + (nps ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'no_pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + noPcPrice + ' TK</div></div><div class="pkg-title">Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+      }
       container.innerHTML = html;
     }
     
-    function selectRootBrand(id) { vibrate(); window.checkoutBundle = null; selectedRootBrand = id; selectedRootProcessor = null; selectedItem = null; resetCoupon(); clearMsg(); renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function selectRootBrand(id) { vibrate(); window.checkoutBundle = null; selectedRootBrand = id; selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedItem = null; resetCoupon(); clearMsg(); renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function selectRootRegion(bid, rid) { vibrate(); window.checkoutBundle = null; selectedRootRegion = rid; selectedRootModel = null; selectedRootProcessor = null; selectedItem = null; resetCoupon(); clearMsg(); renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function selectRootModel(bid, rid, mid) { vibrate(); window.checkoutBundle = null; selectedRootModel = mid; selectedRootProcessor = null; selectedItem = null; resetCoupon(); clearMsg(); renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
     function selectRootProcessor(bid, pid) { vibrate(); window.checkoutBundle = null; selectedRootProcessor = pid; selectedItem = null; resetCoupon(); clearMsg(); renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
-    function backToBrands() { vibrate(); selectedRootBrand = null; selectedRootProcessor = null; selectedItem = null; renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function backToBrands() { vibrate(); selectedRootBrand = null; selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedItem = null; renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function backToRegions() { vibrate(); selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedItem = null; renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
+    function backToModels() { vibrate(); selectedRootModel = null; selectedRootProcessor = null; selectedItem = null; renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
     function backToProcessors() { vibrate(); selectedRootProcessor = null; selectedItem = null; renderRootCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
     
     function selectRootMethod(bid, pid, m) {
       vibrate();
       const brand = rootBrands.find(b => b.id === bid);
-      const proc = brand.processors.find(p => p.id === pid);
-      const price = m === "pc" ? proc.pcPrice : proc.noPcPrice;
-      const ml = m === "pc" ? "With PC" : "Without PC";
+      let procName, price, modelName = "";
+      if (brand.regions) {
+        const region = brand.regions.find(r => r.id === selectedRootRegion);
+        const model = region.models.find(mn => mn.id === selectedRootModel);
+        modelName = model.name;
+        if (pid === "snapdragon") { procName = "Snapdragon"; price = m === "pc" ? model.snapPrice : model.snapPrice + 200; }
+        else { procName = "MediaTek"; price = m === "pc" ? model.mtkPrice : model.mtkPrice + 200; }
+      } else {
+        const proc = brand.processors.find(p => p.id === pid);
+        procName = proc.name; price = m === "pc" ? proc.pcPrice : proc.noPcPrice;
+      }
+      const ml = brand.id === "motorola" ? "" : (m === "pc" ? "With PC" : "Without PC");
       window.checkoutBundle = null;
-      selectedItem = { id: "root_" + brand.id + "_" + proc.id + "_" + m, cat: "root", catLabel: "ROOT SERVICE • " + brand.name + " • " + proc.name, name: brand.name + " " + proc.name + " Root (" + ml + ")", price };
+      const fullName = brand.regions ? (brand.name + " " + modelName + " (" + procName + " " + ml + ")") : (brand.name + " " + procName + (ml ? " (" + ml + ")" : ""));
+      const fullCat = brand.regions ? ("ROOT SERVICE • " + brand.name + " • " + selectedRootRegion.toUpperCase() + " • " + modelName + " • " + procName) : ("ROOT SERVICE • " + brand.name + " • " + procName);
+      const itemId = brand.regions ? ("root_" + brand.id + "_" + selectedRootRegion + "_" + selectedRootModel + "_" + pid + "_" + m) : ("root_" + brand.id + "_" + pid + "_" + m);
+      selectedItem = { id: itemId, cat: "root", catLabel: fullCat, name: fullName, price };
       resetCoupon(); clearMsg(); updateFormFieldsVisibility(); renderRootCards(document.getElementById("cardList")); renderSummary(); 
       scrollToOrderForm(); 
     }
@@ -1406,4 +1500,4 @@
 
   </script>
 </body>
-</html>
+          </html>
