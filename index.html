@@ -47,106 +47,52 @@
 
     .header-top { padding: 16px 16px 0 16px; }
     
-    /* 🌟 আপডেটেড ইলাস্ট্রেটেড ব্যানার ডিজাইন 🌟 */
     .banner { 
-      background: linear-gradient(135deg, #090d1a 0%, #15103c 50%, #20135c 100%); 
-      border: 1px solid #4f46e5;
-      box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35), inset 0 0 20px rgba(99, 102, 241, 0.15); 
-      padding: 18px; 
-      border-radius: 18px; 
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); 
+      border: 1px solid #6366f1;
+      box-shadow: 0 0 20px rgba(99, 102, 241, 0.4), inset 0 0 20px rgba(99, 102, 241, 0.1); 
+      padding: 20px; 
+      border-radius: 16px; 
       margin-bottom: 14px; 
       position: relative; 
-      overflow: hidden;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-    }
-    
-    .banner::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(circle at 80% 30%, rgba(56, 189, 248, 0.15) 0%, transparent 60%),
-                        radial-gradient(circle at 20% 80%, rgba(167, 139, 250, 0.1) 0%, transparent 50%);
-      pointer-events: none;
+      gap: 14px;
     }
 
-    .banner-content {
-      flex: 1;
-      z-index: 2;
-      padding-right: 10px;
-    }
-    
-    .banner-visual {
-      flex: 0 0 100px;
-      height: 100px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      z-index: 2;
-    }
-
-    .banner-visual svg {
-      width: 100%;
-      height: 100%;
-      filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.6));
-      animation: floatEffect 4s ease-in-out infinite;
-    }
-
-    @keyframes floatEffect {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50% { transform: translateY(-6px) rotate(2deg); }
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.65; }
+    .app-logo-svg {
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.7));
     }
     
     .badge { 
-      display: inline-flex; 
-      align-items: center;
-      gap: 4px;
-      background: rgba(99, 102, 241, 0.25); 
-      border: 1px solid #818cf8; 
+      display: inline-block; 
+      background: rgba(99, 102, 241, 0.2); 
+      border: 1px solid #6366f1; 
       padding: 4px 10px; 
       border-radius: 999px; 
-      font-size: 11px; 
+      font-size: 12px; 
       font-weight: bold; 
-      margin-bottom: 8px; 
-      color: #c084fc; 
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .banner-promo-tag {
-      font-size: 11px;
-      color: #38bdf8;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px dashed rgba(56, 189, 248, 0.4);
-      padding: 3px 8px;
-      border-radius: 6px;
-      display: inline-block;
-      margin-top: 8px;
-      font-weight: 600;
+      margin-bottom: 6px; 
+      color: #a78bfa; 
     }
     
     .banner h2 { 
-      margin: 0 0 3px 0; 
+      margin: 0 0 4px 0; 
       font-size: 24px; 
       font-weight: 800;
-      background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+      background: -webkit-linear-gradient(#38bdf8, #a78bfa);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      text-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
-      letter-spacing: 0.5px;
+      text-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
     }
     
-    .banner p { margin: 0; font-size: 13px; opacity: 0.95; color: #cbd5e1; font-weight: 500; }
+    .banner p { margin: 0; font-size: 13px; opacity: 0.95; color: #cbd5e1; }
     
-    .top-actions { position: absolute; top: 14px; right: 14px; display: flex; gap: 8px; z-index: 10; }
-    .icon-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 14px; transition: 0.2s; backdrop-filter: blur(4px); }
+    .top-actions { position: absolute; top: 16px; right: 16px; display: flex; gap: 8px; }
+    .icon-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 15px; transition: 0.2s; }
     .icon-btn:hover { background: rgba(255,255,255,0.2); }
 
     .sticky-filters { position: sticky; top: 0; z-index: 50; background: var(--bg-color); padding: 10px 16px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); backdrop-filter: blur(10px); transition: background 0.3s; }
@@ -177,8 +123,9 @@
     .pkg-card.selected { border-color: #38bdf8; background: var(--hover-bg); box-shadow: var(--glow); }
     .pkg-card.disabled { opacity: 0.5; cursor: not-allowed; }
     
-    .pkg-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
-    .pkg-cat { font-size: 12px; color: #38bdf8; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .pkg-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 10px; }
+    .pkg-title-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; }
+    .pkg-cat { font-size: 12px; color: #38bdf8; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; }
     .pkg-title { font-size: 18px; font-weight: 600; margin-bottom: 6px; }
     .pkg-price { font-size: 20px; font-weight: 700; color: #4ade80; }
     .pkg-sub { font-size: 13px; color: var(--text-dark); margin-top: 4px; }
@@ -190,6 +137,21 @@
     .badge-out { background: rgba(127, 29, 29, 0.5); color: #fca5a5; }
     .badge-low-stock { background: rgba(220, 38, 38, 0.9); color: #fff; animation: pulse 2s infinite; }
     .empty-result { text-align: center; color: var(--text-dark); font-size: 14px; padding: 32px 16px; grid-column: 1 / -1; }
+
+    /* Brand / Panel SVG Logos */
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .brand-icon svg { width: 100%; height: 100%; display: block; }
+    .brand-title-wrap { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
 
     .custom-order-btn { margin: 0 16px 20px 16px; padding: 14px; background: var(--input-bg); border: 1px dashed #38bdf8; color: #38bdf8; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; text-align: center; font-family: inherit; display: flex; align-items: center; justify-content: center; gap: 8px; transition: 0.2s; }
     .custom-order-btn:hover { background: rgba(56, 189, 248, 0.1); }
@@ -330,6 +292,9 @@
     .guide-step { display: flex; gap: 12px; margin-bottom: 16px; }
     .guide-num { background: #38bdf8; color: #0b1120; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; }
     .guide-text { font-size: 14px; line-height: 1.5; color: var(--text-main); }
+
+    #qrReader { width: 100%; border-radius: 14px; overflow: hidden; border: 2px solid #38bdf8; background: #000; margin-top: 10px; }
+    .qr-scan-btn { width: 100%; padding: 12px; background: #2563eb; color: #fff; border: none; border-radius: 12px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 12px; }
   </style>
 </head>
 <body>
@@ -337,44 +302,31 @@
     
     <div class="header-top">
       <div class="banner">
-        <div class="top-actions">
-          <button type="button" class="icon-btn" onclick="toggleTheme()" title="Theme Toggle" id="themeBtn">🌓</button>
-          <button type="button" class="icon-btn" onclick="shareApp(event)" title="Share App">📤</button>
-        </div>
-        
-        <div class="banner-content">
+        <!-- 🌟 কাস্টম তৈরি প্রফেশনাল SVG লোগো -->
+        <svg class="app-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="alviGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#6366f1" />
+            </linearGradient>
+            <linearGradient id="alviGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a78bfa" />
+              <stop offset="100%" stop-color="#38bdf8" />
+            </linearGradient>
+          </defs>
+          <polygon points="50,4 92,27 92,73 50,96 8,73 8,27" fill="none" stroke="url(#alviGrad)" stroke-width="5" />
+          <polygon points="50,14 82,32 82,68 50,86 18,68 18,32" fill="rgba(56,189,248,0.08)" stroke="url(#alviGrad2)" stroke-width="2" />
+          <path d="M54 20 L34 52 L48 52 L44 80 L68 44 L53 44 Z" fill="url(#alviGrad)" />
+        </svg>
+        <div>
           <div class="badge">⚡ INSTANT ORDER</div>
           <h2>ALVI ROOT APP</h2>
           <p>প্রিমিয়াম সার্ভিস, সেরা দামে</p>
-          <div class="banner-promo-tag">💥 10% Discount Code: VIPX7K9</div>
         </div>
-
-        <div class="banner-visual">
-          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#38bdf8" />
-                <stop offset="100%" stop-color="#2563eb" />
-              </linearGradient>
-              <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#a78bfa" />
-                <stop offset="100%" stop-color="#6366f1" />
-              </linearGradient>
-            </defs>
-            <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(56, 189, 248, 0.2)" stroke-width="1.5" stroke-dasharray="4 3" />
-            <circle cx="50" cy="50" r="35" fill="none" stroke="rgba(167, 139, 250, 0.15)" stroke-width="1" />
-            <rect x="32" y="16" width="36" height="68" rx="6" fill="#0b1120" stroke="url(#phoneGrad)" stroke-width="2.5" />
-            <rect x="35" y="20" width="30" height="60" rx="4" fill="rgba(30, 41, 59, 0.85)" />
-            <path d="M 37 32 L 63 32 M 37 68 L 63 68" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1" />
-            <path d="M 50 20 L 50 30 M 50 70 L 50 80 M 35 50 L 42 50 M 58 50 L 65 50" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1" />
-            <circle cx="50" cy="23" r="1.5" fill="#38bdf8" />
-            <path d="M 50 34 C 54 34, 60 36, 62 39 C 62 48, 58 55, 50 61 C 42 55, 38 48, 38 39 C 40 36, 46 34, 50 34 Z" fill="url(#shieldGrad)" />
-            <path d="M 46 47 L 49 50 L 55 43" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M 72 25 L 77 34 L 72 35 L 75 42" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" />
-            <path d="M 24 62 L 28 70 L 23 71 L 26 78" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" />
-          </svg>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="toggleTheme()" title="Theme Toggle" id="themeBtn">🌓</button>
+          <button class="icon-btn" onclick="shareApp()" title="Share App">📤</button>
         </div>
-
       </div>
     </div>
 
@@ -463,6 +415,8 @@
           <span class="pay-guide-link" onclick="openPaymentGuide()">❓ কীভাবে পেমেন্ট করবেন? (গাইড দেখুন)</span>
         </div>
 
+        <button type="button" class="qr-scan-btn" onclick="openQrScanner()">📷 QR কোড স্ক্যান করুন</button>
+
         <div class="field-group">
           <label for="trxInput">Transaction ID (TrxID) বা সেন্ডার নম্বর</label>
           <input id="trxInput" type="text" placeholder="যেমন: 9A7B6C5D বা 017xxxxxxxx" />
@@ -495,20 +449,20 @@
   </div>
 
   <div class="floating-actions">
-    <button type="button" class="float-btn btn-top" id="backToTop" onclick="scrollToTop()" title="Back to Top">⬆️</button>
+    <button class="float-btn btn-top" id="backToTop" onclick="scrollToTop()" title="Back to Top">⬆️</button>
     <a href="https://wa.me/8801950173170" target="_blank" class="float-btn btn-wa-float" title="WhatsApp">💬</a>
     <a href="tel:01950173170" class="float-btn btn-call-float" title="Direct Call">📞</a>
   </div>
 
   <div class="bottom-nav">
-    <button type="button" class="nav-item active" onclick="scrollToTop(); setFilter('root', document.querySelector('.tab-btn'))">
+    <button class="nav-item active" onclick="scrollToTop(); setFilter('root', document.querySelector('.tab-btn'))">
       <div class="nav-icon">🏠</div>Home
     </button>
-    <button type="button" class="nav-item" onclick="openCart()">
+    <button class="nav-item" onclick="openCart()">
       <div class="nav-icon">🛍️</div>Cart
       <span class="badge-count" id="cartCount">0</span>
     </button>
-    <button type="button" class="nav-item" onclick="openOrders()">
+    <button class="nav-item" onclick="openOrders()">
       <div class="nav-icon">📦</div>Orders
       <span class="badge-count" id="ordersCount">0</span>
     </button>
@@ -587,7 +541,7 @@
         <label>আপনার প্রয়োজন</label>
         <textarea id="customRequirement" rows="4" placeholder="যেমন: Realme 8 এর জন্য root লাগবে..."></textarea>
       </div>
-      <button type="button" class="order-btn" style="width:100%" onclick="submitCustomOrder(this)">🚀 রিকোয়েস্ট পাঠান</button>
+      <button type="button" class="order-btn" style="width:100%" onclick="submitCustomOrder()">🚀 রিকোয়েস্ট পাঠান</button>
     </div>
   </div>
 
@@ -624,6 +578,20 @@
     </div>
   </div>
 
+  <div class="modal" id="qrScannerModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>📷 QR কোড স্ক্যান করুন</h3>
+        <button type="button" onclick="closeQrScanner()">✕</button>
+      </div>
+      <p style="font-size: 13px; color: var(--text-muted); text-align: center; margin-bottom: 10px;">ক্যামেরার সামনে QR কোডটি ধরুন</p>
+      <div id="qrReader"></div>
+      <div id="qrResult" style="margin-top: 12px; text-align: center; font-size: 14px; font-weight: 600; color: #4ade80;"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+
   <script>
     const BOT_TOKEN = "8869127126:AAEWjR6hOE4zchb1go2-OIipRRTVJu-N6eQ";
     const CHAT_ID = "5360470633";
@@ -644,6 +612,77 @@
     const DEFAULT_DELIVERY = "5-10 min";
     const URGENT_FEE = 50;
 
+    // 🎨 অফিসিয়াল ফোন কোম্পানির অরিজিনাল লোগো (SVG)
+    const BRAND_LOGOS = {
+      xiaomi: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#FF6900"/>
+        <path d="M13 16h3.2v16H13V16zm6.5 0H27c3.2 0 5 1.8 5 4.8V32h-3.2v-10.6c0-1.5-.9-2.3-2.4-2.3h-3.7V32h-3.2V16z" fill="#FFFFFF"/>
+      </svg>`,
+      infinix: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#00A651"/>
+        <path d="M12 14h5.2l6.8 9.5 6.8-9.5H36l-9.5 13.2L36 34h-5.2L24 24.3 17.2 34H12l9.5-13.2L12 14z" fill="#FFFFFF"/>
+      </svg>`,
+      tecno: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#005BAA"/>
+        <path d="M11 15h26v5h-8.5v13h-5V20H11v-5z" fill="#FFFFFF"/>
+        <circle cx="34" cy="27" r="3" fill="#00D2FF"/>
+      </svg>`,
+      motorola: `<svg viewBox="0 0 48 48">
+        <circle cx="24" cy="24" r="21" fill="#0072CE"/>
+        <path d="M15 30V20c0-2 1.5-3.5 3.5-3.5S22 18 22 20v10h3V20c0-2 1.5-3.5 3.5-3.5S32 18 32 20v10h3V19.5C35 15.5 32 13 28.5 13c-2.2 0-4 1-5.1 2.5C22.3 14 20.4 13 18.2 13 14.6 13 12 15.8 12 19.8V30h3z" fill="#FFFFFF"/>
+      </svg>`,
+      samsung: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#1428A0"/>
+        <ellipse cx="24" cy="24" rx="17" ry="10.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+        <text x="24" y="27.5" font-size="10.5" font-weight="900" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" letter-spacing="0.5">SAMSUNG</text>
+      </svg>`,
+      realme: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#FFC915"/>
+        <path d="M16 34V16h4v3.2c1.4-2.4 3.6-3.7 6.2-3.7v4.2c-.5-.1-1.1-.2-1.8-.2-2.7 0-4.4 1.6-4.4 4.5v10H16z" fill="#1C1C1C"/>
+      </svg>`,
+      oppo: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#00925B"/>
+        <ellipse cx="24" cy="24" rx="15" ry="9" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+      </svg>`,
+      vivo: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#415FFF"/>
+        <path d="M13 16h4.5l6.5 12.5L30.5 16H35L26.2 34h-4.4L13 16z" fill="#FFFFFF"/>
+      </svg>`,
+      oneplus: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#F5010C"/>
+        <path d="M14 16h4.2v16H14V16zm8.5 6.5h-2.5v-3h2.5v-3.5h3v3.5h2.5v3h-2.5v6.5h-3v-6.5z" fill="#FFFFFF"/>
+      </svg>`,
+      huawei: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#CF0A2C"/>
+        <path d="M24 12c2.2 4 4 7.5 4 10.5 0 2.5-1.7 4.3-4 4.3s-4-1.8-4-4.3c0-3 1.8-6.5 4-10.5z" fill="#FFFFFF"/>
+        <path d="M14 20c3.8 1.5 6.8 3 8.5 5.2-1.5 1.8-4 2.5-6.8 1.4-2.2-1-3.2-3.5-1.7-6.6zm20 0c1.5 3.1.5 5.6-1.7 6.6-2.8 1.1-5.3.4-6.8-1.4 1.7-2.2 4.7-3.7 8.5-5.2z" fill="#FFFFFF"/>
+        <circle cx="24" cy="31" r="3.5" fill="#FFFFFF"/>
+      </svg>`,
+      nokia: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#124191"/>
+        <text x="24" y="27" font-size="9.5" font-weight="900" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" letter-spacing="0.5">NOKIA</text>
+      </svg>`,
+      itel: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#F47920"/>
+        <text x="24" y="28" font-size="11" font-weight="900" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif">itel</text>
+      </svg>`,
+      panel: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#4F46E5"/>
+        <rect x="11" y="14" width="26" height="20" rx="4" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+        <path d="M16 20h10v3H16v-3zm0 6h16v3H16v-3z" fill="#4ADE80"/>
+      </svg>`,
+      account: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#0EA5E9"/>
+        <circle cx="24" cy="18" r="6" fill="#FFFFFF"/>
+        <path d="M13 36c1.5-5 6-7.5 11-7.5s9.5 2.5 11 7.5H13z" fill="#FFFFFF"/>
+      </svg>`,
+      file: `<svg viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#F59E0B"/>
+        <path d="M15 12h13l6 6v18H15V12zm12 1v6h6l-6-6z" fill="#FFFFFF"/>
+        <path d="M19 24h10v2H19v-2zm0 4h10v2H19v-2z" fill="#0F172A"/>
+      </svg>`
+    };
+
     const rootBrands = [
       {
         id: "xiaomi", name: "Xiaomi",
@@ -651,39 +690,39 @@
           {
             id: "global", name: "Global",
             models: [
-              { id: "xiaomi_13", name: "Xiaomi 13", snapPrice: 500, mtkPrice: 400 },
-              { id: "xiaomi_14", name: "Xiaomi 14", snapPrice: 600, mtkPrice: 500 },
-              { id: "xiaomi_15", name: "Xiaomi 15", snapPrice: 700, mtkPrice: 600 },
-              { id: "xiaomi_17", name: "Xiaomi 17", snapPrice: 800, mtkPrice: 700 },
-              { id: "redmi_note_12", name: "Redmi Note 12", snapPrice: 400, mtkPrice: 350 },
-              { id: "redmi_note_13", name: "Redmi Note 13", snapPrice: 450, mtkPrice: 400 },
-              { id: "redmi_note_14", name: "Redmi Note 14", snapPrice: 500, mtkPrice: 450 },
-              { id: "redmi_12", name: "Redmi 12", snapPrice: 350, mtkPrice: 300 },
-              { id: "redmi_13", name: "Redmi 13", snapPrice: 400, mtkPrice: 350 },
-              { id: "poco_f5", name: "POCO F5", snapPrice: 550, mtkPrice: 450 },
-              { id: "poco_f6", name: "POCO F6", snapPrice: 600, mtkPrice: 500 },
-              { id: "poco_x6_pro", name: "POCO X6 Pro", snapPrice: 550, mtkPrice: 450 },
-              { id: "poco_x7", name: "POCO X7", snapPrice: 650, mtkPrice: 550 }
+              { id: "xiaomi_13", name: "Xiaomi 13", price: 500 },
+              { id: "xiaomi_14", name: "Xiaomi 14", price: 600 },
+              { id: "xiaomi_15", name: "Xiaomi 15", price: 700 },
+              { id: "xiaomi_17", name: "Xiaomi 17", price: 800 },
+              { id: "redmi_note_12", name: "Redmi Note 12", price: 400 },
+              { id: "redmi_note_13", name: "Redmi Note 13", price: 450 },
+              { id: "redmi_note_14", name: "Redmi Note 14", price: 500 },
+              { id: "redmi_12", name: "Redmi 12", price: 350 },
+              { id: "redmi_13", name: "Redmi 13", price: 400 },
+              { id: "poco_f5", name: "POCO F5", price: 550 },
+              { id: "poco_f6", name: "POCO F6", price: 600 },
+              { id: "poco_x6_pro", name: "POCO X6 Pro", price: 550 },
+              { id: "poco_x7", name: "POCO X7", price: 650 }
             ]
           },
           {
             id: "chinese", name: "Chinese",
             models: [
-              { id: "xiaomi_13_cn", name: "Xiaomi 13", snapPrice: 500, mtkPrice: 400 },
-              { id: "xiaomi_14_cn", name: "Xiaomi 14", snapPrice: 600, mtkPrice: 500 },
-              { id: "xiaomi_15_cn", name: "Xiaomi 15", snapPrice: 700, mtkPrice: 600 },
-              { id: "redmi_note_12_cn", name: "Redmi Note 12", snapPrice: 400, mtkPrice: 350 },
-              { id: "redmi_note_13_cn", name: "Redmi Note 13", snapPrice: 450, mtkPrice: 400 },
-              { id: "poco_f5_cn", name: "POCO F5", snapPrice: 550, mtkPrice: 450 }
+              { id: "xiaomi_13_cn", name: "Xiaomi 13", price: 500 },
+              { id: "xiaomi_14_cn", name: "Xiaomi 14", price: 600 },
+              { id: "xiaomi_15_cn", name: "Xiaomi 15", price: 700 },
+              { id: "redmi_note_12_cn", name: "Redmi Note 12", price: 400 },
+              { id: "redmi_note_13_cn", name: "Redmi Note 13", price: 450 },
+              { id: "poco_f5_cn", name: "POCO F5", price: 550 }
             ]
           },
           {
             id: "miui", name: "MIUI",
             models: [
-              { id: "redmi_note_11", name: "Redmi Note 11", snapPrice: 400, mtkPrice: 350 },
-              { id: "redmi_note_10", name: "Redmi Note 10", snapPrice: 350, mtkPrice: 300 },
-              { id: "redmi_10c", name: "Redmi 10C", snapPrice: 300, mtkPrice: 250 },
-              { id: "redmi_9a", name: "Redmi 9A", snapPrice: 250, mtkPrice: 200 }
+              { id: "redmi_note_11", name: "Redmi Note 11", price: 400 },
+              { id: "redmi_note_10", name: "Redmi Note 10", price: 350 },
+              { id: "redmi_10c", name: "Redmi 10C", price: 300 },
+              { id: "redmi_9a", name: "Redmi 9A", price: 250 }
             ]
           }
         ]
@@ -705,8 +744,8 @@
       { 
         id: "motorola", name: "Motorola", 
         processors: [
-          { id: "country_lock", name: "Country Lock", pcPrice: 1500, noPcPrice: 1500 },
-          { id: "no_lock",      name: "No Lock",      pcPrice: 1000, noPcPrice: 1000 }
+          { id: "country_lock", name: "Country Lock (1500 TK)", pcPrice: 1500, noPcPrice: 1500 },
+          { id: "no_lock",      name: "No Lock (1000 TK)",      pcPrice: 1000, noPcPrice: 1000 }
         ] 
       },
       { id: "samsung", name: "Samsung", processors: [ { id: "exynos", name: "Exynos", pcPrice: 500, noPcPrice: 700 }, { id: "snapdragon", name: "Snapdragon", pcPrice: 550, noPcPrice: 750 } ] },
@@ -774,6 +813,12 @@
     let searchQuery = "";
     let appliedCoupon = null;
     let isUrgent = false;
+    let html5QrCode = null;
+
+    function getBrandLogoHtml(key) {
+      const svg = BRAND_LOGOS[key] || BRAND_LOGOS.panel;
+      return '<span class="brand-icon">' + svg + '</span>';
+    }
 
     function vibrate() { if (navigator.vibrate) navigator.vibrate(50); }
 
@@ -839,13 +884,12 @@
       document.getElementById("themeBtn").innerText = "☀️";
     }
 
-    function shareApp(ev) {
+    function shareApp() {
       vibrate();
       if (navigator.share) {
         navigator.share({ title: 'ALVI ROOT APP', text: 'সেরা দামে রুট সার্ভিস, প্যানেল ও অ্যাকাউন্ট কিনুন!', url: window.location.href }).catch(console.error);
       } else {
-        const targetBtn = (ev && ev.currentTarget) || document.querySelector(".top-actions .icon-btn:nth-child(2)");
-        copyNumber(window.location.href, targetBtn);
+        copyNumber(window.location.href, event.target);
         alert("লিঙ্ক কপি করা হয়েছে! এখন বন্ধুদের সাথে শেয়ার করুন।");
       }
     }
@@ -917,7 +961,7 @@
       let total = 0;
       el.innerHTML = cart.map((item, idx) => {
         total += item.price;
-        return '<div class="order-item"><button type="button" class="cart-remove-btn" onclick="removeFromCart(' + idx + ')">❌ Remove</button><div class="order-tag">' + esc(item.catLabel) + '</div><div><strong>' + esc(item.name) + '</strong></div><div style="color:#4ade80;font-weight:700;margin-top:4px;">' + esc(item.price) + ' TK</div></div>';
+        return '<div class="order-item"><button class="cart-remove-btn" onclick="removeFromCart(' + idx + ')">❌ Remove</button><div class="order-tag">' + item.catLabel + '</div><div><strong>' + item.name + '</strong></div><div style="color:#4ade80;font-weight:700;margin-top:4px;">' + item.price + ' TK</div></div>';
       }).join("");
       document.getElementById("cartTotalAmount").innerText = total + " TK";
     }
@@ -928,16 +972,54 @@
       const cart = getCart();
       if(!cart.length) { alert("কার্ট খালি!"); return; }
       closeModal('cartModal');
+      let total = cart.reduce((sum, item) => sum + item.price, 0);
+      document.getElementById("sItem").innerText = "বান্ডেল অর্ডার (" + cart.length + " items)";
+      document.getElementById("sCat").innerText = "MULTIPLE PACKAGES";
+      document.getElementById("sFinal").innerText = total + " TK";
+      document.getElementById("discountRow").style.display = "none";
       window.checkoutBundle = cart;
-      resetCoupon();
       document.getElementById("contactGroup").style.display = "block";
       document.getElementById("deviceNoteGroup").style.display = "block";
       document.getElementById("paymentBox").style.display = "block";
       document.getElementById("orderMsg").innerText = "বান্ডেল পেমেন্টের জন্য নিচে TrxID দিন।";
-      renderSummary();
       scrollToOrderForm();
     }
     function closeModal(id) { vibrate(); document.getElementById(id).classList.remove("show"); }
+
+    function openQrScanner() {
+      vibrate();
+      document.getElementById("qrScannerModal").classList.add("show");
+      document.getElementById("qrResult").innerText = "";
+      setTimeout(() => {
+        try {
+          if (html5QrCode) { html5QrCode.clear(); html5QrCode = null; }
+          html5QrCode = new Html5Qrcode("qrReader");
+          html5QrCode.start(
+            { facingMode: "environment" },
+            { fps: 10, qrbox: { width: 220, height: 220 } },
+            (decodedText) => {
+              vibrate();
+              document.getElementById("qrResult").innerText = "✅ Scanned: " + decodedText;
+              document.getElementById("trxInput").value = decodedText;
+              closeQrScanner();
+            },
+            (errorMessage) => { /* ignore */ }
+          ).catch(err => {
+            document.getElementById("qrResult").innerText = "❌ ক্যামেরা চালু করা যায়নি: " + err;
+          });
+        } catch (e) {
+          document.getElementById("qrResult").innerText = "❌ স্ক্যানার চালু করা যায়নি।";
+        }
+      }, 300);
+    }
+
+    function closeQrScanner() {
+      vibrate();
+      document.getElementById("qrScannerModal").classList.remove("show");
+      if (html5QrCode) {
+        try { html5QrCode.stop().then(() => { html5QrCode.clear(); html5QrCode = null; }).catch(() => {}); } catch (e) {}
+      }
+    }
 
     function handleSearch(value) {
       searchQuery = (value || "").toLowerCase().trim();
@@ -955,7 +1037,7 @@
     function getSavedOrders() { try { const r = localStorage.getItem(ORDERS_KEY); const a = r ? JSON.parse(r) : []; return Array.isArray(a) ? a : []; } catch (e) { return []; } }
     function saveOrderToHistory(o) { try { const a = getSavedOrders(); a.unshift(o); localStorage.setItem(ORDERS_KEY, JSON.stringify(a.slice(0, 50))); updateOrdersBadge(); } catch (e) {} }
     function updateOrdersBadge() { const c = getSavedOrders().length; const b = document.getElementById("ordersCount"); if (!b) return; if (c > 0) { b.style.display = "inline-block"; b.innerText = c > 99 ? "99+" : String(c); } else b.style.display = "none"; }
-    function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&").replace(/</g, "<").replace(/>/g, ">").replace(/"/g, """).replace(/'/g, "'"); }
+    function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
     function fmtDate(ts) { try { const d = new Date(ts); const p = n => String(n).padStart(2, "0"); return p(d.getDate()) + "/" + p(d.getMonth() + 1) + "/" + d.getFullYear() + " " + p(d.getHours()) + ":" + p(d.getMinutes()); } catch (e) { return ""; } }
     
     function openOrders() { 
@@ -1021,7 +1103,7 @@
 
     function copyNumber(text, btn) {
       vibrate();
-      const onDone = () => { const o = (btn && btn.getAttribute("data-label")) || "📋 Copy"; if (btn) { btn.classList.add("copied"); btn.innerText = "✓ Copied"; setTimeout(() => { btn.classList.remove("copied"); btn.innerText = o; }, 1500); } };
+      const onDone = () => { const o = btn.getAttribute("data-label") || "📋 Copy"; btn.classList.add("copied"); btn.innerText = "✓ Copied"; setTimeout(() => { btn.classList.remove("copied"); btn.innerText = o; }, 1500); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(onDone).catch(() => fallbackCopy(text, onDone));
       else fallbackCopy(text, onDone);
     }
@@ -1088,8 +1170,8 @@
     }
 
     function updateFormFieldsVisibility() {
-      const cg = document.getElementById("contactGroup");
-      const ng = document.getElementById("deviceNoteGroup");
+      const cg = document.getElementById("contactGroup"), ci = document.getElementById("customerContact");
+      const ng = document.getElementById("deviceNoteGroup"), ni = document.getElementById("deviceNote");
       if (isPanelMode() && !window.checkoutBundle) { cg.style.display = "none"; ng.style.display = "none"; }
       else { cg.style.display = "block"; ng.style.display = "block"; }
     }
@@ -1099,7 +1181,7 @@
       vibrate();
       currentFilter = filter;
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      if (btnEl) btnEl.classList.add("active");
+      btnEl.classList.add("active");
       selectedRootBrand = null; selectedRootRegion = null; selectedRootModel = null; selectedRootProcessor = null; selectedPanelId = null; selectedAccountId = null; selectedFileId = null; selectedItem = null;
       window.checkoutBundle = null;
       resetCoupon();
@@ -1112,7 +1194,7 @@
       vibrate();
       currentPanelType = panelType;
       document.querySelectorAll(".sub-tab-btn").forEach(b => b.classList.remove("active"));
-      if (btnEl) btnEl.classList.add("active");
+      btnEl.classList.add("active");
       selectedPanelId = null; selectedItem = null; window.checkoutBundle = null; resetCoupon();
       renderCards(); renderSummary();
       scrollToCards();
@@ -1126,78 +1208,122 @@
       renderPanelCards(c);
     }
 
+    // 🌟 ROOT FLOW: Xiaomi-তে Processor Name ছাড়া সরাসরি With PC / Without PC
     function renderRootCards(container) {
+      // LEVEL 1: Brand list with official company logo on right
       if (!selectedRootBrand) {
         let filtered = rootBrands.filter(b => !searchQuery || b.name.toLowerCase().includes(searchQuery));
         if (!filtered.length) { container.innerHTML = '<div class="empty-result">কোনো ফলাফল পাওয়া যায়নি।</div>'; return; }
         
         container.innerHTML = filtered.map(b =>
-          '<div class="pkg-card" onclick="selectRootBrand(\'' + b.id + '\')"><div class="pkg-header"><div class="pkg-cat">⚙️ ROOT SERVICE</div></div><div class="pkg-title">' + b.name + '</div><div class="pkg-sub">Tap to select options</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+          '<div class="pkg-card" onclick="selectRootBrand(\'' + b.id + '\')">' +
+            '<div class="pkg-header"><div class="pkg-cat">⚙️ ROOT SERVICE</div></div>' +
+            '<div class="brand-title-wrap">' +
+              '<div class="pkg-title" style="margin-bottom:0;">' + b.name + '</div>' +
+              getBrandLogoHtml(b.id) +
+            '</div>' +
+            '<div class="pkg-sub">Tap to select options</div>' +
+            '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+          '</div>'
         ).join("");
         return;
       }
       
       const brand = rootBrands.find(b => b.id === selectedRootBrand);
       
+      // LEVEL 2 (Xiaomi): Region selection
       if (brand.regions && !selectedRootRegion) {
         let html = '<button type="button" class="back-btn" onclick="backToBrands()">← Back</button>';
         html += brand.regions.map(reg => 
-          '<div class="pkg-card" onclick="selectRootRegion(\'' + brand.id + '\', \'' + reg.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • REGION</div></div><div class="pkg-title">' + reg.name + '</div><div class="pkg-sub">Tap to select Model</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div></div>'
+          '<div class="pkg-card" onclick="selectRootRegion(\'' + brand.id + '\', \'' + reg.id + '\')">' +
+            '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • REGION</div></div>' +
+            '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + reg.name + '</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+            '<div class="pkg-sub">Tap to select Model</div>' +
+            '<div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div>' +
+          '</div>'
         ).join("");
         container.innerHTML = html;
         return;
       }
 
+      // LEVEL 3 (Xiaomi): Model selection (without processor names)
       if (brand.regions && selectedRootRegion && !selectedRootModel) {
         const region = brand.regions.find(r => r.id === selectedRootRegion);
         let html = '<button type="button" class="back-btn" onclick="backToRegions()">← Back to Regions</button>';
         html += region.models.map(mod => 
-          '<div class="pkg-card" onclick="selectRootModel(\'' + brand.id + '\', \'' + region.id + '\', \'' + mod.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + region.name + '</div></div><div class="pkg-title">' + mod.name + '</div><div class="pkg-sub">Tap to see Processor options</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+          '<div class="pkg-card" onclick="selectRootModel(\'' + brand.id + '\', \'' + region.id + '\', \'' + mod.id + '\')">' +
+            '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + region.name + '</div></div>' +
+            '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + mod.name + '</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+            '<div class="pkg-sub">Tap to see With PC / Without PC</div>' +
+            '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+          '</div>'
         ).join("");
         container.innerHTML = html;
         return;
       }
 
+      // LEVEL 2 (Non-Xiaomi): Processor / Option selection with brand logo on right
       if (!brand.regions && !selectedRootProcessor) {
         let html = '<button type="button" class="back-btn" onclick="backToBrands()">← Back</button>';
         html += brand.processors.map(proc => 
-          '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'' + proc.id + '\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • OPTION</div></div><div class="pkg-title">' + proc.name + '</div><div class="pkg-sub">Tap to continue</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
+          '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'' + proc.id + '\')">' +
+            '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • OPTION</div></div>' +
+            '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + proc.name + '</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+            '<div class="pkg-sub">Tap to continue</div>' +
+            '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+          '</div>'
         ).join("");
         container.innerHTML = html;
         return;
       }
 
-      if (brand.regions && selectedRootModel && !selectedRootProcessor) {
+      // LEVEL 4 (Xiaomi): With PC / Without PC directly (No processor name shown!)
+      if (brand.regions && selectedRootModel) {
         const region = brand.regions.find(r => r.id === selectedRootRegion);
         const model = region.models.find(m => m.id === selectedRootModel);
+        const pcs = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_pc");
+        const nps = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_no_pc");
         let html = '<button type="button" class="back-btn" onclick="backToModels()">← Back to Models</button>';
-        html += '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'snapdragon\')"><div class="pkg-header"><div class="pkg-cat">' + model.name + ' • PROCESSOR</div></div><div class="pkg-title">Snapdragon</div><div class="pkg-sub">Tap to see With PC / Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
-        html += '<div class="pkg-card" onclick="selectRootProcessor(\'' + brand.id + '\', \'mediatek\')"><div class="pkg-header"><div class="pkg-cat">' + model.name + ' • PROCESSOR</div></div><div class="pkg-title">MediaTek</div><div class="pkg-sub">Tap to see With PC / Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        
+        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'direct\', \'pc\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + model.name + '</div><div class="pkg-price">' + model.price + ' TK</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">With PC</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
+
+        html += '<div class="pkg-card ' + (nps ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'direct\', \'no_pc\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + model.name + '</div><div class="pkg-price">' + (model.price + 200) + ' TK</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">Without PC</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
+
         container.innerHTML = html;
         return;
       }
 
-      let procName, pcPrice, noPcPrice, modelName = "";
-      if (brand.regions) {
-        const region = brand.regions.find(r => r.id === selectedRootRegion);
-        const model = region.models.find(m => m.id === selectedRootModel);
-        modelName = model.name;
-        if (selectedRootProcessor === "snapdragon") { procName = "Snapdragon"; pcPrice = model.snapPrice; noPcPrice = model.snapPrice + 200; }
-        else { procName = "MediaTek"; pcPrice = model.mtkPrice; noPcPrice = model.mtkPrice + 200; }
-      } else {
-        const proc = brand.processors.find(p => p.id === selectedRootProcessor);
-        procName = proc.name; pcPrice = proc.pcPrice; noPcPrice = proc.noPcPrice;
-      }
-
+      // LEVEL 3 (Non-Xiaomi): With PC / Without PC
+      const proc = brand.processors.find(p => p.id === selectedRootProcessor);
       const pcs = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_pc");
       const nps = selectedItem && selectedItem.id.startsWith("root_") && selectedItem.id.endsWith("_no_pc");
       let html = '<button type="button" class="back-btn" onclick="backToProcessors()">← Back</button>';
       
       if (brand.id === "motorola") {
-        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + pcPrice + ' TK</div></div><div class="pkg-title">' + procName + '</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + proc.id + '\', \'pc\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + proc.name + '</div><div class="pkg-price">' + proc.pcPrice + ' TK</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + proc.name + '</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
       } else {
-        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + pcPrice + ' TK</div></div><div class="pkg-title">With PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
-        html += '<div class="pkg-card ' + (nps ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + selectedRootProcessor + '\', \'no_pc\')"><div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + procName + '</div><div class="pkg-price">' + noPcPrice + ' TK</div></div><div class="pkg-title">Without PC</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+        html += '<div class="pkg-card ' + (pcs ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + proc.id + '\', \'pc\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + proc.name + '</div><div class="pkg-price">' + proc.pcPrice + ' TK</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">With PC</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
+        html += '<div class="pkg-card ' + (nps ? "selected" : "") + '" onclick="selectRootMethod(\'' + brand.id + '\', \'' + proc.id + '\', \'no_pc\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + brand.name + ' • ' + proc.name + '</div><div class="pkg-price">' + proc.noPcPrice + ' TK</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">Without PC</div>' + getBrandLogoHtml(brand.id) + '</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
       }
       container.innerHTML = html;
     }
@@ -1214,22 +1340,32 @@
     function selectRootMethod(bid, pid, m) {
       vibrate();
       const brand = rootBrands.find(b => b.id === bid);
-      let procName, price, modelName = "";
+      let price, modelName = "";
+      let procName = "";
+      let itemId = "";
+      let fullCat = "";
+      let fullName = "";
+
       if (brand.regions) {
         const region = brand.regions.find(r => r.id === selectedRootRegion);
         const model = region.models.find(mn => mn.id === selectedRootModel);
         modelName = model.name;
-        if (pid === "snapdragon") { procName = "Snapdragon"; price = m === "pc" ? model.snapPrice : model.snapPrice + 200; }
-        else { procName = "MediaTek"; price = m === "pc" ? model.mtkPrice : model.mtkPrice + 200; }
+        price = m === "pc" ? model.price : model.price + 200;
+        const ml = m === "pc" ? "With PC" : "Without PC";
+        fullName = brand.name + " " + modelName + " (" + ml + ")";
+        fullCat = "ROOT SERVICE • " + brand.name + " • " + selectedRootRegion.toUpperCase() + " • " + modelName;
+        itemId = "root_" + brand.id + "_" + selectedRootRegion + "_" + selectedRootModel + "_" + m;
       } else {
         const proc = brand.processors.find(p => p.id === pid);
-        procName = proc.name; price = m === "pc" ? proc.pcPrice : proc.noPcPrice;
+        procName = proc.name;
+        price = m === "pc" ? proc.pcPrice : proc.noPcPrice;
+        const ml = brand.id === "motorola" ? "" : (m === "pc" ? "With PC" : "Without PC");
+        fullName = brand.name + " " + procName + (ml ? " (" + ml + ")" : "");
+        fullCat = "ROOT SERVICE • " + brand.name + " • " + procName;
+        itemId = "root_" + brand.id + "_" + pid + "_" + m;
       }
-      const ml = brand.id === "motorola" ? "" : (m === "pc" ? "With PC" : "Without PC");
+
       window.checkoutBundle = null;
-      const fullName = brand.regions ? (brand.name + " " + modelName + " (" + procName + " " + ml + ")") : (brand.name + " " + procName + (ml ? " (" + ml + ")" : ""));
-      const fullCat = brand.regions ? ("ROOT SERVICE • " + brand.name + " • " + selectedRootRegion.toUpperCase() + " • " + modelName + " • " + procName) : ("ROOT SERVICE • " + brand.name + " • " + procName);
-      const itemId = brand.regions ? ("root_" + brand.id + "_" + selectedRootRegion + "_" + selectedRootModel + "_" + pid + "_" + m) : ("root_" + brand.id + "_" + pid + "_" + m);
       selectedItem = { id: itemId, cat: "root", catLabel: fullCat, name: fullName, price };
       resetCoupon(); clearMsg(); updateFormFieldsVisibility(); renderRootCards(document.getElementById("cardList")); renderSummary(); 
       scrollToOrderForm(); 
@@ -1244,7 +1380,7 @@
         html += panel.durations.map((d, idx) => {
           const itemId = "panel_" + panel.id + "_" + idx;
           const sel = selectedItem && selectedItem.id === itemId;
-          return '<div class="pkg-card ' + (sel ? "selected" : "") + (out ? " disabled" : "") + '" onclick="' + (out ? "" : "selectPanelDuration('" + panel.id + "', " + idx + ")") + '"><div class="pkg-header"><div class="pkg-cat">🎮 ' + panel.label + '</div><div class="pkg-price">' + d.price + ' TK</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span>' + (out ? '<span class="badge-mini badge-out">❌ Out</span>' : '<span class="badge-mini badge-in">✅ Available</span>') + '</div></div>';
+          return '<div class="pkg-card ' + (sel ? "selected" : "") + (out ? " disabled" : "") + '" onclick="' + (out ? "" : "selectPanelDuration('" + panel.id + "', " + idx + ")") + '"><div class="pkg-header"><div class="pkg-cat">' + panel.label + '</div><div class="pkg-price">' + d.price + ' TK</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span>' + (out ? '<span class="badge-mini badge-out">❌ Out</span>' : '<span class="badge-mini badge-in">✅ Available</span>') + '</div></div>';
         }).join("");
         container.innerHTML = html;
         return;
@@ -1273,7 +1409,12 @@
           stockBadge = '<span class="badge-mini badge-in">✅ In Stock</span>';
         }
 
-        return '<div class="pkg-card' + (out ? " disabled" : "") + '" onclick="' + (out ? "" : "selectPanel('" + panel.id + "')") + '"><div class="pkg-header"><div class="pkg-cat">🎮 ' + tag + '</div></div><div class="pkg-title">' + panel.name + '</div><div class="pkg-sub">Tap to see days & price</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span>' + stockBadge + '</div></div>';
+        return '<div class="pkg-card' + (out ? " disabled" : "") + '" onclick="' + (out ? "" : "selectPanel('" + panel.id + "')") + '">' +
+          '<div class="pkg-header"><div class="pkg-cat">' + tag + '</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + panel.name + '</div>' + getBrandLogoHtml('panel') + '</div>' +
+          '<div class="pkg-sub">Tap to see days & price</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span>' + stockBadge + '</div>' +
+        '</div>';
       }).join("");
     }
     function selectPanel(id) { vibrate(); window.checkoutBundle = null; selectedPanelId = id; selectedItem = null; resetCoupon(); clearMsg(); renderPanelCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
@@ -1296,7 +1437,7 @@
         html += acc.durations.map((d, idx) => {
           const itemId = "account_" + acc.id + "_" + idx;
           const sel = selectedItem && selectedItem.id === itemId;
-          return '<div class="pkg-card ' + (sel ? "selected" : "") + '" onclick="selectAccountOption(\'' + acc.id + '\', ' + idx + ')"><div class="pkg-header"><div class="pkg-cat">👤 ' + acc.label + '</div><div class="pkg-price">' + d.price + ' TK</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
+          return '<div class="pkg-card ' + (sel ? "selected" : "") + '" onclick="selectAccountOption(\'' + acc.id + '\', ' + idx + ')"><div class="pkg-header"><div class="pkg-cat">' + acc.label + '</div><div class="pkg-price">' + d.price + ' TK</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>';
         }).join("");
         container.innerHTML = html;
         return;
@@ -1305,9 +1446,15 @@
       
       if (!filtered.length) { container.innerHTML = '<div class="empty-result">কোনো ফলাফল পাওয়া যায়নি।</div>'; return; }
       
-      container.innerHTML = filtered.map(a =>
-        '<div class="pkg-card" onclick="selectAccount(\'' + a.id + '\')"><div class="pkg-header"><div class="pkg-cat">👤 ACCOUNT SHOP</div></div><div class="pkg-title">' + a.name + '</div><div class="pkg-sub">Tap to see options & price</div><div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div></div>'
-      ).join("");
+      container.innerHTML = filtered.map(a => {
+        const brandKey = a.id.replace("_account", "");
+        return '<div class="pkg-card" onclick="selectAccount(\'' + a.id + '\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">ACCOUNT SHOP</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + a.name + '</div>' + getBrandLogoHtml(brandKey) + '</div>' +
+          '<div class="pkg-sub">Tap to see options & price</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-delivery">⚡ ' + DEFAULT_DELIVERY + '</span><span class="badge-mini badge-in">✅ Available</span></div>' +
+        '</div>';
+      }).join("");
     }
     function selectAccount(id) { vibrate(); window.checkoutBundle = null; selectedAccountId = id; selectedItem = null; resetCoupon(); clearMsg(); renderAccountCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
     function backToAccounts() { vibrate(); selectedAccountId = null; selectedItem = null; renderAccountCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
@@ -1329,7 +1476,7 @@
         html += file.durations.map((d, idx) => {
           const itemId = "file_" + file.id + "_" + idx;
           const sel = selectedItem && selectedItem.id === itemId;
-          return '<div class="pkg-card ' + (sel ? "selected" : "") + '" onclick="selectFileOption(\'' + file.id + '\', ' + idx + ')"><div class="pkg-header"><div class="pkg-cat">📁 ' + file.label + '</div><div class="pkg-price">ফ্রি</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Download</span></div></div>';
+          return '<div class="pkg-card ' + (sel ? "selected" : "") + '" onclick="selectFileOption(\'' + file.id + '\', ' + idx + ')"><div class="pkg-header"><div class="pkg-cat">' + file.label + '</div><div class="pkg-price">ফ্রি</div></div><div class="pkg-title">' + d.label + '</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Download</span></div></div>';
         }).join("");
         container.innerHTML = html;
         return;
@@ -1339,7 +1486,12 @@
       if (!filtered.length) { container.innerHTML = '<div class="empty-result">কোনো ফাইল পাওয়া যায়নি।</div>'; return; }
       
       container.innerHTML = filtered.map(f =>
-        '<div class="pkg-card" onclick="selectFile(\'' + f.id + '\')"><div class="pkg-header"><div class="pkg-cat">📁 ROOT FILE</div></div><div class="pkg-title">' + f.name + '</div><div class="pkg-sub">Tap to download</div><div class="pkg-badges"><span class="badge-mini badge-in">✅ Free</span></div></div>'
+        '<div class="pkg-card" onclick="selectFile(\'' + f.id + '\')">' +
+          '<div class="pkg-header"><div class="pkg-cat">ROOT FILE</div></div>' +
+          '<div class="brand-title-wrap"><div class="pkg-title" style="margin-bottom:0;">' + f.name + '</div>' + getBrandLogoHtml('file') + '</div>' +
+          '<div class="pkg-sub">Tap to download</div>' +
+          '<div class="pkg-badges"><span class="badge-mini badge-in">✅ Free</span></div>' +
+        '</div>'
       ).join("");
     }
     function selectFile(id) { vibrate(); window.checkoutBundle = null; selectedFileId = id; selectedItem = null; resetCoupon(); clearMsg(); renderFileCards(document.getElementById("cardList")); renderSummary(); scrollToCards(); }
@@ -1410,15 +1562,15 @@
       vibrate();
       selectedPayMethod = method;
       document.querySelectorAll(".pay-btn").forEach(b => b.classList.remove("active"));
-      if (btnEl) btnEl.classList.add("active");
+      btnEl.classList.add("active");
       const num = PAYMENT_NUMBERS[method] || "01XXXXXXXXX";
-      const qrUrl = "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + encodeURIComponent(num);
+      const qrUrl = "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + num;
       
       document.getElementById("payInfoBox").innerHTML =
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">' +
-          '<div style="text-align:left;"><strong>' + esc(method) + ' (Send Money):</strong><br/>' +
-          '<span style="font-size:18px;letter-spacing:1px;font-weight:700;color:#4ade80;">' + esc(num) + '</span></div>' +
-          '<button type="button" class="copy-btn" data-label="📋 Copy" onclick="copyNumber(\'' + esc(num) + '\', this)">📋 Copy</button>' +
+          '<div style="text-align:left;"><strong>' + method + ' (Send Money):</strong><br/>' +
+          '<span style="font-size:18px;letter-spacing:1px;font-weight:700;color:#4ade80;">' + num + '</span></div>' +
+          '<button type="button" class="copy-btn" data-label="📋 Copy" onclick="copyNumber(\'' + num + '\', this)">📋 Copy</button>' +
         '</div>' +
         '<div style="margin-bottom:12px;font-size:13px;">অথবা নিচের QR কোডটি স্ক্যান করে পেমেন্ট করুন:</div>' +
         '<img src="' + qrUrl + '" class="qr-img" alt="QR Code" />';
@@ -1492,14 +1644,14 @@
       m.innerText = "✅ আপনার অর্ডার ও পেমেন্ট তথ্য সফলভাবে গ্রহণ করা হয়েছে!";
       r.style.display = "block";
       
-      let receiptHTML = "<div><strong>Order ID:</strong> " + esc(newOrder.id) + "</div>" +
+      let receiptHTML = "<div><strong>Order ID:</strong> " + newOrder.id + "</div>" +
         (isUrgent ? "<div style='color:#ef4444;font-weight:bold;'>⚡ URGENT DELIVERY</div>" : "") +
-        "<div><strong>Package:</strong> " + esc(newOrder.pkg) + "</div>" +
-        (disc > 0 ? "<div><strong>Discount:</strong> " + esc(disc) + " TK</div>" : "") +
-        "<div><strong>Total:</strong> " + esc(final) + " TK</div>" +
-        "<div><strong>Payment:</strong> " + esc(newOrder.payMethod) + " — <code>" + esc(newOrder.trx) + "</code></div>" +
-        (newOrder.showContact ? "<div><strong>Contact:</strong> " + esc(newOrder.contact) + "</div>" : "") +
-        (newOrder.showNote ? "<div><strong>Note:</strong> " + esc(newOrder.note) + "</div>" : "");
+        "<div><strong>Package:</strong> " + newOrder.pkg + "</div>" +
+        (disc > 0 ? "<div><strong>Discount:</strong> " + disc + " TK</div>" : "") +
+        "<div><strong>Total:</strong> " + final + " TK</div>" +
+        "<div><strong>Payment:</strong> " + newOrder.payMethod + " — <code>" + newOrder.trx + "</code></div>" +
+        (newOrder.showContact ? "<div><strong>Contact:</strong> " + newOrder.contact + "</div>" : "") +
+        (newOrder.showNote ? "<div><strong>Note:</strong> " + newOrder.note + "</div>" : "");
 
       let receiptText = "Order ID: " + newOrder.id + "\n" +
         "Package: " + newOrder.pkg + "\n" +
@@ -1507,10 +1659,9 @@
         "Payment: " + newOrder.payMethod + " (" + newOrder.trx + ")\n" +
         "Contact: " + (newOrder.contact || "N/A");
       
-      const encodedReceiptText = encodeURIComponent(receiptText);
       receiptHTML += '<div class="receipt-actions">' +
-        '<button type="button" class="rcp-btn rcp-copy" onclick="copyReceipt(decodeURIComponent(\'' + encodedReceiptText + '\'))">📋 Copy</button>' +
-        '<button type="button" class="rcp-btn rcp-share" onclick="shareReceipt(decodeURIComponent(\'' + encodedReceiptText + '\'))">📤 Share</button>' +
+        '<button type="button" class="rcp-btn rcp-copy" onclick="copyReceipt(`' + receiptText + '`)">📋 Copy</button>' +
+        '<button type="button" class="rcp-btn rcp-share" onclick="shareReceipt(`' + receiptText + '`)">📤 Share</button>' +
         '</div>';
 
       r.innerHTML = receiptHTML;
@@ -1528,19 +1679,16 @@
       r.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
-    async function submitCustomOrder(btnEl) {
+    async function submitCustomOrder() {
       vibrate();
       const contact = document.getElementById("customContact").value.trim();
       const req = document.getElementById("customRequirement").value.trim();
       
       if (!contact || !req) { alert("দয়া করে যোগাযোগ এবং আপনার প্রয়োজন দুটোই লিখুন।"); return; }
       
-      const btn = btnEl || document.querySelector("#customOrderModal .order-btn");
-      const oldText = btn ? btn.innerText : "🚀 রিকোয়েস্ট পাঠান";
-      if (btn) {
-        btn.innerText = "পাঠানো হচ্ছে...";
-        btn.disabled = true;
-      }
+      const btn = event.target;
+      btn.innerText = "পাঠানো হচ্ছে...";
+      btn.disabled = true;
 
       let text = "🛠️ *নতুন কাস্টম রিকোয়েস্ট* 🛠️\n" +
         "━━━━━━━━━━━━━━━\n" +
@@ -1558,10 +1706,8 @@
       } catch (e) {
         alert("দুঃখিত, পাঠানো যায়নি। দয়া করে সাপোর্টে যোগাযোগ করুন।");
       } finally {
-        if (btn) {
-          btn.innerText = oldText;
-          btn.disabled = false;
-        }
+        btn.innerText = "🚀 রিকোয়েস্ট পাঠান";
+        btn.disabled = false;
       }
     }
 
@@ -1587,6 +1733,7 @@
         document.getElementById("welcomeModal").classList.add("show");
       }
     }, 2000);
+
   </script>
 </body>
-</html>
+  </html>
